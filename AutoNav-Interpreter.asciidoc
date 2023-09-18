@@ -9,7 +9,7 @@ New information is categorized into "sections" e.g. 1.2, 4.3, 6.8. This is to he
 
 == Table of contents
 
-(#section-1)[Section 1]
+https://github.com/Auto-Nav-Group/docs/wiki/AutoNav-Interpreter#section-1[Section 1]
 
 
 == High-Level Overview
