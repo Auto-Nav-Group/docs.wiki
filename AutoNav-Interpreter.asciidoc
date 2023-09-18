@@ -31,9 +31,11 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 == Section 2
+
+Section 2 is all about logging of events, and how we store data, such as ids, robot metrics, and everything else. 
 === 2.1 Action ID System
 
-All actions are assigned an ID. This ID is used to lookup the action which is stored in a database. Here is the code we use to generate an ID:
+All actions are assigned an ID. This ID is used to look up the action that is stored in a database. Here is the code we use to generate an ID:
 
 [source, java]
 ----
