@@ -7,6 +7,11 @@ The AutoNav Interpreter is responsible for interpreting commands sent from the s
 New information is categorized into "sections" e.g. 1.2, 4.3, 6.8. This is to help you navigate the documentation better. Easily navigate through those sections on the sidebar.
 
 
+== Table of contents
+
+(#section-1)[Section 1]
+
+
 == High-Level Overview
 
 (insert the diagram here)
