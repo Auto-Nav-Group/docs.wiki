@@ -10,3 +10,40 @@ The AutoNav Interpreter is responsible for interpreting commands sent from the s
 This diagram shows the high-level overview of the AutoNav Interpreter system. Below we go more in-depth about the components of this system
 
 === HTTP 
+
+
+:source-highlighter: rouge
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+=== Action ID System
+
+All actions are assigned an ID. This ID is used to lookup the action which is stored in a database. Here is the code we use to generate an ID:
+
+[source, java]
+----
+protected String genID() {
+    int n = 6;
+    String alphaStr = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    + "0123456789"
+    + "abcdefghijklmnopqrstuvwxyz";
+
+    StringBuilder sb = new StringBuilder(n);
+    for (int i=0;i<n;i++) {
+        int index = (int)(alphaStr.length() * Math.random());
+
+        sb.append(alphaStr.charAt(index));            
+    }
+    sb.insert(3, "-", 0, 1);
+    return sb.toString();
+}
+----
+
+[quote]
+Example of an ID generated with the function: `luX-fMZ`
+
+IDs are stored in a database accessible by all AutoNav programs. The interface program would primarily be using this, just to display the contents of the database as a log. 
